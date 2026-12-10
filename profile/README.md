@@ -75,6 +75,14 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 | [Solid_Propulsion](https://github.com/ISSUIUC/Solid_Propulsion) | All software for Solid Propulsion E-Hardware | Jack Smolen; Mariano Rodriguez |✅ |
 | [Solid_PCBs](https://github.com/ISSUIUC/Solid_PCBs) | Solid Propulsion E-Hardware PCB Design| Jack Smolen | ✅|
 
+## Human Lander Challenge (HuLC) Repos
+
+###
+
+| Name | Description | Point of Contact | Active |
+|---|---|---|---|
+| [HuLC-27](https://github.com/ISSUIUC/HuLC-27) |RF signal mapping software for the 2027 challenge | Aiden Huang | ✅ |
+
 ### Branch Conventions (follow these to the best of your abilities)
 
 `feature/my-feature`: for something new
