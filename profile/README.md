@@ -53,7 +53,7 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 | [TelemegaDecode](https://github.com/ISSUIUC/TelemegaDecode) | Application that allows us to decode and display telemetry from Altus Metrum altimeters| Thomas McManamen | ❌|
 | [SAM-Turret](https://github.com/ISSUIUC/SAM-Turret) |Illinois Space Society's codebase for controls and software necessary for SAM Turret | Ahmed Khan; Max Kulasik |✅ |
 | [Weather Station](https://github.com/ISSUIUC/Weather-Station-Software) | Firmware for our weather station PCB | Harish Shankar; Melody Parker; Eddie Tang |✅ |
-| [Launch Boxes](https://github.com/ISSUIUC/Launch-Box-Software)| Firmware for a custom implementation of TeleLaunch | Eddie Tang | ✅ | 
+| [Launch Boxes](https://github.com/ISSUIUC/Launch-Box-Software)| Firmware for a custom implementation of TeleLaunch | @pmallineni; Eddie Tang; Melody Parker | ✅ | 
 
 ### Onboarding
 
