@@ -25,6 +25,7 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 | Name | Description | Point of Contact | Active |
 |---|---|---|---|
 | [MIDAS-Software](https://github.com/ISSUIUC/MIDAS-Software) | Illinois Space Society's main flight software codebase for the MIDAS avionics system, currently contains MIDAS Firmware, Feather Duo Firmware, Data offload scripts, and CAM-MK2 Firmware | Thomas McManamen; Melody Parker; Ahmed Khan; Eddie Tang |✅|
+| [MIDAS Micro](https://github.com/ISSUIUC/MIDAS-MICRO) | MIDAS Micro firmware (separate repo due to it using an STM32 environment) | KacperParaniuk; Eddie Tang | ✅ | 
 | [MIDAS-Hardware-Test](https://github.com/ISSUIUC/MIDAS-Hardware-Test) | Unit testing repository for the MIDAS sensor suite. Used for hardware bring up. | Melody Parker |✅ |
 | [GNC-SILSIM](https://github.com/ISSUIUC/GNC-SILSIM) | Illinois Space Society's Guidance, Navigation, and Controls Software-in-the-Loop simulation | Ahmed Khan |✅|
 | [BAGEL-Software](https://github.com/ISSUIUC/BAGEL-Software) | Illinois Space Society's main flight software codebase for BAGEL, our Bluetooth Switch Board | Melody Parker | ✅|
@@ -39,6 +40,7 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 |---|---|---|---|
 | [CAM-Software](https://github.com/ISSUIUC/CAM-Software) |Flight software for the CAM MK3 and EAGLE boards as part of ARRL Big Brother | Eddie Tang |✅ |
 | [CAM-Software-Test](https://github.com/ISSUIUC/CAM-Software-Test) | LR2021 Driver testing and implementation. Can be used for CAM & EAGLE bringup when issues need to be isolated| Eddie Tang | ✅|
+| [Experimental Flight Board](https://github.com/ISSUIUC/Experimental-Flight-Board) | Flight & bring-up software for EFB, a flight board used to integrate with our solids team | Melody Parker | ✅ |
 
 
 ### Auxiliary Ground Systems
@@ -50,6 +52,8 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 | [TeleDecode](https://github.com/ISSUIUC/TeleDecode) | Software for our TeleDecoder board meant to interface with TeleMegas|Jennifer Luo; Benson Zhou|✅ |
 | [TelemegaDecode](https://github.com/ISSUIUC/TelemegaDecode) | Application that allows us to decode and display telemetry from Altus Metrum altimeters| Thomas McManamen | ❌|
 | [SAM-Turret](https://github.com/ISSUIUC/SAM-Turret) |Illinois Space Society's codebase for controls and software necessary for SAM Turret | Ahmed Khan; Max Kulasik |✅ |
+| [Weather Station](https://github.com/ISSUIUC/Weather-Station-Software) | Firmware for our weather station PCB | Harish Shankar; Melody Parker; Eddie Tang |✅ |
+| [Launch Boxes](https://github.com/ISSUIUC/Launch-Box-Software)| Firmware for a custom implementation of TeleLaunch | Eddie Tang | ✅ | 
 
 ### Onboarding
 
@@ -83,7 +87,7 @@ We do epic tech projects like rockets (think: epic avionics systems) and engines
 |---|---|---|---|
 | [HuLC-27](https://github.com/ISSUIUC/HuLC-27) |RF signal mapping software for the 2027 challenge | Aiden Huang | ✅ |
 
-### Branch Conventions (follow these to the best of your abilities)
+## Branch Conventions (follow these to the best of your abilities)
 
 `feature/my-feature`: for something new
 
